@@ -1,0 +1,22 @@
+# Python & build artifacts
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.egg-info/
+
+# Virtual environments & tool caches
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local environment & OS files
+.env
+.direnv/
+.DS_Store
+
+# Advent of Code puzzle inputs (copyrighted & per-user; do not commit)
+**/inputs/*.txt
+!**/inputs/*.example.txt
+!**/inputs/.gitkeep
+*.input.txt
